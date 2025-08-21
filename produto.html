@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cora Café • E-commerce</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+</head><body><header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Cora Café Logo"></a>
+    <form class="search" action="busca.html" method="get">
+      <input type="search" name="q" placeholder="Buscar café, cápsulas, acessórios...">
+      <button class="btn primary" type="submit">Buscar</button>
+    </form>
+    <nav class="nav">
+      <a href="produtos.html">Produtos</a>
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="contato.html">Contato</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="pedidos.html">Pedidos</a>
+    </nav>
+  </div>
+</header>
+<main class="section product-page container">
+  <div class="gallery">
+    <img src="assets/foto_3.png" alt="Kit Degustação" class="main-img">
+    <div class="thumbs">
+      <img src="assets/foto_3.png" alt="Miniatura 1">
+      <img src="assets/foto_2.png" alt="Miniatura 2">
+      <img src="assets/foto_4.png" alt="Miniatura 3">
+    </div>
+  </div>
+  <div class="surface" style="padding:18px">
+    <h1>Kit Degustação — Origens</h1>
+    <p class="price">R$ 89,90</p>
+    <p>Quatro microlotes de café especial com perfis distintos para você comparar métodos e descobrir novos sabores em casa.</p>
+    <div class="grid-2">
+      <div class="field"><label>Quantidade</label><input type="number" min="1" value="1"></div>
+      <div class="field"><label>Moagem</label>
+        <select><option>Média (coado)</option><option>Fina (espresso)</option><option>Grão inteiro</option></select>
+      </div>
+    </div>
+    <p style="margin-top:12px"><button class="btn primary" type="button" disabled>Adicionar ao carrinho</button></p>
+    <ul>
+      <li>Torra fresca semanal</li>
+      <li>Origem e rastreabilidade</li>
+      <li>Notas: chocolate, caramelo e cítrico</li>
+    </ul>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="assets/logo.svg" alt="Cora Café Logo" height="36">
+      <p>Sabores de café especial para o seu dia — do grão à xícara.</p>
+    </div>
+    <div><h4>Institucional</h4><ul>
+      <li><a href="quem-somos.html">Quem somos</a></li>
+      <li><a href="contato.html">Contato</a></li></ul></div>
+    <div><h4>Ajuda</h4><ul>
+      <li><a href="pedidos.html">Meus pedidos</a></li>
+      <li><a href="#">Trocas e devoluções</a></li></ul></div>
+    <div><h4>Newsletter</h4>
+      <form class="newsletter" action="#">
+        <input type="email" placeholder="Seu e-mail" required>
+        <button class="btn secondary" type="submit">Inscrever</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">© 2025 Cora Café. Todos os direitos reservados.</div>
+</footer></body></html>

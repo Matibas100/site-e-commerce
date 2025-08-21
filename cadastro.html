@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cora Café • E-commerce</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+</head><body><header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Cora Café Logo"></a>
+    <form class="search" action="busca.html" method="get">
+      <input type="search" name="q" placeholder="Buscar café, cápsulas, acessórios...">
+      <button class="btn primary" type="submit">Buscar</button>
+    </form>
+    <nav class="nav">
+      <a href="produtos.html">Produtos</a>
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="contato.html">Contato</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="pedidos.html">Pedidos</a>
+    </nav>
+  </div>
+</header>
+<main class="section">
+  <div class="container">
+    <h1>Cadastro</h1>
+    <form class="surface form" action="#" style="padding:18px;margin-top:12px">
+      <div class="grid-2">
+        <div class="field"><label>Nome completo</label><input type="text" required></div>
+        <div class="field"><label>E-mail</label><input type="email" required></div>
+        <div class="field"><label>Senha</label><input type="password" required></div>
+        <div class="field"><label>Confirmar senha</label><input type="password" required></div>
+        <div class="field grid-span-2"><label>Endereço</label><input type="text" required placeholder="Rua, número, bairro"></div>
+        <div class="field"><label>Cidade</label><input type="text" required></div>
+        <div class="field"><label>CEP</label><input type="text" required placeholder="00000-000"></div>
+      </div>
+      <p style="margin-top:12px"><label><input type="checkbox" required> Aceito os termos de uso</label></p>
+      <p><button class="btn primary" type="submit">Criar conta</button></p>
+    </form>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="assets/logo.svg" alt="Cora Café Logo" height="36">
+      <p>Sabores de café especial para o seu dia — do grão à xícara.</p>
+    </div>
+    <div><h4>Institucional</h4><ul>
+      <li><a href="quem-somos.html">Quem somos</a></li>
+      <li><a href="contato.html">Contato</a></li></ul></div>
+    <div><h4>Ajuda</h4><ul>
+      <li><a href="pedidos.html">Meus pedidos</a></li>
+      <li><a href="#">Trocas e devoluções</a></li></ul></div>
+    <div><h4>Newsletter</h4>
+      <form class="newsletter" action="#">
+        <input type="email" placeholder="Seu e-mail" required>
+        <button class="btn secondary" type="submit">Inscrever</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">© 2025 Cora Café. Todos os direitos reservados.</div>
+</footer></body></html>
